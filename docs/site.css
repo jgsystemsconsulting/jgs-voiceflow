@@ -5,9 +5,10 @@
 @font-face{font-family:'Inter';font-weight:400;font-style:normal;font-display:swap;src:url('fonts/inter-400.woff2') format('woff2');}
 @font-face{font-family:'Inter';font-weight:600;font-style:normal;font-display:swap;src:url('fonts/inter-600.woff2') format('woff2');}
 :root{
+  color-scheme:dark;
   --ink:#0a0a0b; --ink-2:#111113; --ink-3:#16171a; --ink-4:#1e2024;
   --line:#2a2d33; --line-2:#3a3e46;
-  --mute:#6b7078; --mute-2:#8b9099;
+  --mute:#7d828a; --mute-2:#8b9099;
   --text:#c7ccd3; --text-hi:#e8ebf0;
   --paper:#f4f2ec; --paper-ink:#0a0a0b;
   --mono:'JetBrains Mono',ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace;
@@ -25,7 +26,7 @@ a:hover{border-color:var(--paper);}
 h1,h2,h3{color:var(--text-hi);font-family:var(--mono);font-weight:700;letter-spacing:-0.02em;}
 .masthead{border-bottom:1px solid var(--line);}
 .masthead .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 1.5rem;padding-top:14px;padding-bottom:14px;}
-.masthead span{font:700 .625rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mute);}
+.masthead span{font:700 .75rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--text-hi);}
 .masthead b{color:var(--text);font-weight:700;}
 .hero{padding:var(--pad-section) 0;border-bottom:1px solid var(--line);}
 .hero h1{font-size:clamp(2rem,5vw,3.5rem);line-height:1.05;margin-bottom:1.25rem;}
